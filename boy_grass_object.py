@@ -54,6 +54,7 @@ class Big_Ball:
         pass
 
     def update(self):
+        self.y -= 5
         pass
 
 class Small_Ball:
@@ -66,6 +67,7 @@ class Small_Ball:
         pass
 
     def update(self):
+        self.y -= 5
         pass
 
 
