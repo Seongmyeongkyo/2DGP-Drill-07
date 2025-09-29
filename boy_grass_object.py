@@ -33,7 +33,7 @@ open_canvas()
 class Boy:
     def __init__(self):
         self.image = load_image('run_animation.png')
-        self.x = random.randint(100, 700)
+        self.x = random.randint(50, 400)
         self.frame = random.randint(0,7)
     def draw(self):
         self.image.clip_draw(self.frame * 100, 0, 100, 100, self.x, 90)
