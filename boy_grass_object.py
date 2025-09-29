@@ -50,7 +50,7 @@ class Big_Ball:
         self.x, self.y = random.randint(50, 750), 599
 
     def draw(self):
-        self.image.draw(41, 41, 0, 41, self.x, self.y)
+        self.image.draw(self.x, self.y)
         pass
 
     def update(self):
@@ -62,7 +62,7 @@ class Small_Ball:
         self.x, self.y = random.randint(50, 750), 599
 
     def draw(self):
-        self.image.draw(21, 21, 0, 21, self.x, self.y)
+        self.image.draw(self.x, self.y)
         pass
 
     def update(self):
@@ -83,6 +83,13 @@ def reset_world():
     # 소년 11명을 만들고 월드에 추가
     team = [Boy() for _ in range(11)]
     world += team
+
+    # 크기가 다른 두 공 총 20개를 만들고 월드에 추가
+    count = random.randint(1, 21)
+    big_balls = [Big_Ball() for _ in range(count)]
+    small_balls = [Small_Ball() for _ in range(20 - count)]
+    world += big_balls
+    world += small_balls
 
     pass
 
