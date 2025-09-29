@@ -54,7 +54,10 @@ class Big_Ball:
         pass
 
     def update(self):
-        self.y -= 5
+        if self.y > 65:
+            self.y -= 5
+        else:
+            self.y = 65
         pass
 
 class Small_Ball:
@@ -67,7 +70,10 @@ class Small_Ball:
         pass
 
     def update(self):
-        self.y -= 5
+        if self.y > 55:
+            self.y -= 5
+        else:
+            self.y = 55
         pass
 
 
