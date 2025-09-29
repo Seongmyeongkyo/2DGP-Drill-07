@@ -96,7 +96,7 @@ def reset_world():
     world += team
 
     # 크기가 다른 두 공 총 20개를 만들고 월드에 추가
-    count = random.randint(1, 21)
+    count = random.randint(1, 20)
     big_balls = [Big_Ball() for _ in range(count)]
     small_balls = [Small_Ball() for _ in range(20 - count)]
     world += big_balls
