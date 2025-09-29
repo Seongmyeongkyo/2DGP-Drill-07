@@ -44,10 +44,6 @@ class Boy:
         self.frame = (self.frame + 1) % 8
         pass
 
-# 낙하 속도 랜덤 설정
-fall_speed = random.randint(1, 10)
-
-
 class Big_Ball:
     def __init__(self):
         self.image = load_image('ball41x41.png')
@@ -58,8 +54,9 @@ class Big_Ball:
         pass
 
     def update(self):
+        fall_speed = random.randint(1, 10)
         if self.y > 65:
-            self.y -= 5
+            self.y -= fall_speed
         else:
             self.y = 65
         pass
@@ -74,8 +71,9 @@ class Small_Ball:
         pass
 
     def update(self):
+        fall_speed = random.randint(1, 10)
         if self.y > 55:
-            self.y -= 5
+            self.y -= fall_speed
         else:
             self.y = 55
         pass
