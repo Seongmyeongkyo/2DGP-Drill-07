@@ -44,21 +44,6 @@ class Boy:
         self.frame = (self.frame + 1) % 8
         pass
 
-class Zombie:
-    def __init__(self):
-        self.x, self.y = 100, 170
-        self.frame = 0
-        self.image = load_image('zombie_run_animation.png')
-
-    def update(self):
-        self.frame = (self.frame + 1) % 10
-        self.x += 5
-
-    def draw(self):
-        frame_width = self.image.w // 10
-        frame_height = self.image.h
-        self.image.clip_draw(self.frame * frame_width, 0, frame_width, frame_height, self.x, self.y, frame_width // 2, frame_height // 2)
-
 def reset_world():
     global running
     global world # world list - 모든 객체들을 가지고 있는 리스트
@@ -74,9 +59,6 @@ def reset_world():
     team = [Boy() for _ in range(11)]
     world += team
 
-    # 좀비 1명을 만들고 월드에 추가
-    zombie = Zombie()
-    world.append(zombie)
     pass
 
 
