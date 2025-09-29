@@ -44,6 +44,16 @@ class Boy:
         self.frame = (self.frame + 1) % 8
         pass
 
+class Big_Ball:
+    def __init__(self):
+        self.image = load_image('ball41x41.png')
+        self.x, self.y = random.randint(50, 750), 599
+
+class Small_Ball:
+    def __init__(self):
+        self.image = load_image('ball21x21.png')
+        self.x, self.y = random.randint(50, 750), 599
+
 def reset_world():
     global running
     global world # world list - 모든 객체들을 가지고 있는 리스트
@@ -58,6 +68,7 @@ def reset_world():
     # 소년 11명을 만들고 월드에 추가
     team = [Boy() for _ in range(11)]
     world += team
+
 
     pass
 
