@@ -48,15 +48,16 @@ class Big_Ball:
     def __init__(self):
         self.image = load_image('ball41x41.png')
         self.x, self.y = random.randint(50, 750), 599
+        self.fall_speed = random.randint(1, 10)
 
     def draw(self):
         self.image.draw(self.x, self.y)
         pass
 
     def update(self):
-        fall_speed = random.randint(1, 10)
+
         if self.y > 65:
-            self.y -= fall_speed
+            self.y -= self.fall_speed
         else:
             self.y = 65
         pass
@@ -65,15 +66,15 @@ class Small_Ball:
     def __init__(self):
         self.image = load_image('ball21x21.png')
         self.x, self.y = random.randint(50, 750), 599
+        self.fall_speed = random.randint(1, 10)
 
     def draw(self):
         self.image.draw(self.x, self.y)
         pass
 
     def update(self):
-        fall_speed = random.randint(1, 10)
         if self.y > 55:
-            self.y -= fall_speed
+            self.y -= self.fall_speed
         else:
             self.y = 55
         pass
