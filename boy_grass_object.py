@@ -28,6 +28,7 @@ def handle_events():
             running = False
 
 
+
 open_canvas()
 
 class Boy:
