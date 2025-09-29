@@ -50,6 +50,7 @@ class Big_Ball:
         self.x, self.y = random.randint(50, 750), 599
 
     def draw(self):
+        self.image.draw(41, 41, 0, 41, self.x, self.y)
         pass
 
     def update(self):
@@ -61,6 +62,7 @@ class Small_Ball:
         self.x, self.y = random.randint(50, 750), 599
 
     def draw(self):
+        self.image.draw(21, 21, 0, 21, self.x, self.y)
         pass
 
     def update(self):
@@ -81,7 +83,6 @@ def reset_world():
     # 소년 11명을 만들고 월드에 추가
     team = [Boy() for _ in range(11)]
     world += team
-
 
     pass
 
