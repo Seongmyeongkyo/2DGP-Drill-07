@@ -44,6 +44,10 @@ class Boy:
         self.frame = (self.frame + 1) % 8
         pass
 
+# 낙하 속도 랜덤 설정
+fall_speed = random.randint(1, 10)
+
+
 class Big_Ball:
     def __init__(self):
         self.image = load_image('ball41x41.png')
